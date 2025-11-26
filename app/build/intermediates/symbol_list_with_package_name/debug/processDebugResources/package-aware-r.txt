@@ -3607,6 +3607,8 @@ id titleEditText
 id title_template
 id toggle
 id toolbar
+id toolbar_add_news
+id toolbar_edit_news
 id toolbar_news_detail
 id top
 id topPanel

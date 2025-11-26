@@ -3606,6 +3606,8 @@ int id titleEditText 0x7f0801ec
 int id title_template 0x7f0801ed
 int id toggle 0x7f0801ee
 int id toolbar 0x7f0801ef
+int id toolbar_add_news 0x7f08021d
+int id toolbar_edit_news 0x7f08021e
 int id toolbar_news_detail 0x7f080216
 int id top 0x7f0801f0
 int id topPanel 0x7f0801f1

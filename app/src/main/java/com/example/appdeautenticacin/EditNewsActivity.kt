@@ -2,9 +2,11 @@ package com.example.appdeautenticacin
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import android.view.MenuItem
 import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
+import androidx.appcompat.widget.Toolbar
 import com.google.firebase.firestore.FirebaseFirestore
 
 class EditNewsActivity : AppCompatActivity() {
@@ -23,6 +25,11 @@ class EditNewsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_edit_news)
 
+        val toolbar = findViewById<Toolbar>(R.id.toolbar_edit_news)
+        setSupportActionBar(toolbar)
+        supportActionBar?.title = "Editar Noticia"
+        supportActionBar?.setDisplayHomeAsUpEnabled(true)
+
         db = FirebaseFirestore.getInstance()
         newsId = intent.getStringExtra("news_id")
 
@@ -39,6 +46,14 @@ class EditNewsActivity : AppCompatActivity() {
         saveButton.setOnClickListener {
             updateNewsData()
         }
+    }
+
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        if (item.itemId == android.R.id.home) {
+            finish()
+            return true
+        }
+        return super.onOptionsItemSelected(item)
     }
 
     private fun loadNewsData() {

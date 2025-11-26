@@ -41,6 +41,8 @@ id saveButton
 id summaryEditText
 id titleEditText
 id toolbar
+id toolbar_add_news
+id toolbar_edit_news
 id toolbar_news_detail
 id tvLogin
 id tvRecoverPassword
