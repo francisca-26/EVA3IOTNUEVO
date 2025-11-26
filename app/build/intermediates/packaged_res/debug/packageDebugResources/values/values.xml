@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="celeste">#03A9F4</color>
+    <color name="celeste_dark">#0288D1</color>
+    <color name="ic_launcher_background">#BD62FF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_logo">Logo App de Autenticación</string>
+    <string name="app_name">App de Autenticación</string>
+    <string name="confirmar_contraseña">Confirmar contraseña</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="default_web_client_id" translatable="false">573695612456-a17kkoiajngd332b9mdnj9tb4difpu2r.apps.googleusercontent.com</string>
+    <string name="enviar_enlace">Enviar Enlace</string>
+    <string name="gcm_defaultSenderId" translatable="false">573695612456</string>
+    <string name="google_api_key" translatable="false">AIzaSyDBvZJoaY-6yxIrF0IKAcYxULqjSkyjY-c</string>
+    <string name="google_app_id" translatable="false">1:573695612456:android:6d461f7c8278088ea4871d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDBvZJoaY-6yxIrF0IKAcYxULqjSkyjY-c</string>
+    <string name="google_storage_bucket" translatable="false">eva3iotnuevo.firebasestorage.app</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="instrucciones_recuperacion">Ingrese su correo electrónico y le enviaremos un enlace para restablecer su contraseña</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="project_id" translatable="false">eva3iotnuevo</string>
+    <string name="recuperar_clave">Recuperar clave</string>
+    <string name="recuperar_contraseña_titulo">Recuperar Contraseña</string>
+    <string name="registrar">Registrar</string>
+    <string name="registrar_cuenta">Registrar cuenta</string>
+    <string name="registrar_cuenta_titulo">Registrar Cuenta</string>
+    <string name="separador"> | </string>
+    <string name="volver_login">Volver al inicio de sesión</string>
+    <string name="ya_tienes_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+    <style name="Theme.AppdeAutenticacion" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/celeste</item>
+        <item name="colorPrimaryVariant">@color/celeste_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="Theme.AppdeAutenticacion.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="Theme.AppdeAutenticacion.NoActionBar" parent="Theme.AppdeAutenticacion">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.AppdeAutenticacion.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+</resources>

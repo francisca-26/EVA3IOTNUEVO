@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App de Autenticación</string>
+
+    <!-- Splash Screen -->
+    <string name="app_logo">Logo App de Autenticación</string>
+
+    <!-- Login Activity -->
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="registrar_cuenta">Registrar cuenta</string>
+    <string name="recuperar_clave">Recuperar clave</string>
+    <string name="separador"> | </string>
+
+    <!-- Register Activity -->
+    <string name="registrar_cuenta_titulo">Registrar Cuenta</string>
+    <string name="nombre_completo">Nombre completo</string>
+    <string name="confirmar_contraseña">Confirmar contraseña</string>
+    <string name="registrar">Registrar</string>
+    <string name="ya_tienes_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Recover Password Activity -->
+    <string name="recuperar_contraseña_titulo">Recuperar Contraseña</string>
+    <string name="instrucciones_recuperacion">Ingrese su correo electrónico y le enviaremos un enlace para restablecer su contraseña</string>
+    <string name="enviar_enlace">Enviar Enlace</string>
+    <string name="volver_login">Volver al inicio de sesión</string>
+
+    <!-- Firebase -->
+    <string name="default_web_client_id">50551718042-8vge6v6a6k53gn1v1vsd8nprc65l194e.apps.googleusercontent.com</string>
+</resources>

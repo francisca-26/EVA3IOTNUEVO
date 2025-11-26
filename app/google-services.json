@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "573695612456",
+    "project_id": "eva3iotnuevo",
+    "storage_bucket": "eva3iotnuevo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573695612456:android:6d461f7c8278088ea4871d",
+        "android_client_info": {
+          "package_name": "com.example.appdeautenticacin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "573695612456-a17kkoiajngd332b9mdnj9tb4difpu2r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBvZJoaY-6yxIrF0IKAcYxULqjSkyjY-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "573695612456-a17kkoiajngd332b9mdnj9tb4difpu2r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">573695612456-a17kkoiajngd332b9mdnj9tb4difpu2r.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">573695612456</string>
+    <string name="google_api_key" translatable="false">AIzaSyDBvZJoaY-6yxIrF0IKAcYxULqjSkyjY-c</string>
+    <string name="google_app_id" translatable="false">1:573695612456:android:6d461f7c8278088ea4871d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDBvZJoaY-6yxIrF0IKAcYxULqjSkyjY-c</string>
+    <string name="google_storage_bucket" translatable="false">eva3iotnuevo.firebasestorage.app</string>
+    <string name="project_id" translatable="false">eva3iotnuevo</string>
+</resources>

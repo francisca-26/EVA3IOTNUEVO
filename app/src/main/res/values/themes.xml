@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.AppdeAutenticacion" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/celeste</item>
+        <item name="colorPrimaryVariant">@color/celeste_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.AppdeAutenticacion.NoActionBar" parent="Theme.AppdeAutenticacion">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.AppdeAutenticacion.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.AppdeAutenticacion.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>
